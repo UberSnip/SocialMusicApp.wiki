@@ -1,4 +1,4 @@
-## Getting started!
+## Setting up your own API.
 
 This page is dedicated solely to setting up the project to work from your own server.
 
