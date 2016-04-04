@@ -1,5 +1,5 @@
 ##### class::UBERSNIP_ACCOUNT
-Store information regarding account registered at https://ubersnip.com/. This class also handles the logging in of UberSnip.
+Store information regarding accounts registered at https://ubersnip.com/. This class also handles the logging in of UberSnip.
 
 	//STORES ACCOUNT USERNAME
 	property Platform::String^ Username
