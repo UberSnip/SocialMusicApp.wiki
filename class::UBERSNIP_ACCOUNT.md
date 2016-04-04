@@ -47,6 +47,6 @@ In the default setup, accounts is stored at `MainPage > AccountManager`.
 	//Login the account in
 	myacc->login();
 
-If an error occurs, or the credentials are invalid, myacc->err will be greater than or equal to `1` (Depending on the error code. In the future, we will add more error handling)
+If an error occurs, or the credentials are invalid, `myacc->err` will be greater than or equal to `1` (Depending on the error code. In the future, we will add more error handling)
 
 If the request succeeds, `myacc->UID` will be set -- as well as a generated `token` (`myacc->Token`). In the future, this token will be used for logging back in without a username/password.
