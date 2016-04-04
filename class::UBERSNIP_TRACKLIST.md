@@ -9,7 +9,7 @@ The TrackList stores tracks. -- Acts as a `stream`, not playlist.
 ##### Adding a track to the TrackList
 In the default setup, TrackList is stored at `MainPage > tracks`.
 
-`AccountManager->tracks`
+`Tracks->Append()`
 
 #### Adding a track to our track-list
 
