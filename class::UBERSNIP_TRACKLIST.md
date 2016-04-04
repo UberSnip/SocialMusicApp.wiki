@@ -1,7 +1,7 @@
 ##### class::UBERSNIP_TRACKLIST
 The TrackList stores tracks. -- Acts as a `stream`, not playlist.
 
-	//STORES ARRAY OF ACCOUNTS
+	//ARRAY OF TRACKS / USER STREAM
 	property Windows::UI::Xaml::Interop::IBindableObservableVector^ Tracks
 
 ---
