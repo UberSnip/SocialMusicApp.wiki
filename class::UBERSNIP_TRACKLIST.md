@@ -23,4 +23,4 @@ In the default setup, TrackList is stored at `MainPage > tracks`.
 
 	//FINALLY, ADD TO TRACK LIST
 	//MainPage.xaml.h
-	this->tracks->Append(mytrack);
+	this->Tracks->Append(mytrack);
