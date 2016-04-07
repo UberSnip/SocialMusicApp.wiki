@@ -74,5 +74,4 @@ A snippet for loading track-comments
 	mycomment->SetImageURI("https://ubersnip.com/ubersnip.jpg");
 
 	//FINALLY, ADD TO COMMENT LIST
-	//MainPage.xaml.h
 	this->Comments->Append(mycomment);
