@@ -1,5 +1,5 @@
 ##### class::UBERSNIP_COMMENT
-Store information regarding comments at https://ubersnip.com/. This class also handles the logging in of UberSnip.
+Store information regarding comments at https://ubersnip.com/.
 
 	//STORES COMMENTER USERNAME
 	property Platform::String^ Owner
