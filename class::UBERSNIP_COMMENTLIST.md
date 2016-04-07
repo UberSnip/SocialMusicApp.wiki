@@ -73,5 +73,4 @@ A snippet for loading track-comments
 	mycomment->ID = "104";
 	mycomment->SetImageURI("https://ubersnip.com/ubersnip.jpg");
 
-	//FINALLY, ADD TO COMMENT LIST
 	this->Comments->Append(mycomment);
