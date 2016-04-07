@@ -1,3 +1,4 @@
+![ss_main](https://github.com/UberSnip/SocialMusicApp/blob/UXBlumIO/UXBlumIO/screen_shots/ss_main.gif?raw=true)
 ### MainPage 
 `MainPage` is a wrapper for the majority of the content and functionality within this app. Most other pages are embedded within frames, grid-views, scroll-views, or list-views. 
 
