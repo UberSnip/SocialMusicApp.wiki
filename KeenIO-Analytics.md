@@ -1,5 +1,5 @@
 ### Analytics
-We have integrated the Community KeenIO C++ SDK for analytics. Measuring application usage, error, and general functionality with BigData is extremely simple using the HELPER class. (You may opt to take advantage of the full-sdk for more control).
+We have integrated the Community KeenIO C++ SDK for analytics. Measuring application usage, error, and general functionality with BigData is extremely simple using the HELPER class. (You may opt to take advantage of the full-sdk for more control). Measure application usage, and error reporting.
 
 #### Setting KeenIO Keys and ID's
 
