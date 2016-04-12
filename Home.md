@@ -8,7 +8,7 @@ This social network is a project especially for:
 
 ---
 
-![ss_main](https://github.com/UberSnip/SocialMusicApp/blob/UXBlumIO/UXBlumIO/screen_shots/ss_main.gif?raw=true)
+![ss_main](https://raw.githubusercontent.com/UberSnip/SocialMusicApp/UXBlumIO/UXBlumIO/screen_shots/ss-01.gif)
 
 Classes
 
