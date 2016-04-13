@@ -38,7 +38,15 @@ Account manager - Support for multi-account networks.
 
 ---
 
+### Helper Classes
+
+If you're wanting to avoid as much code as possible, you might want to consider the [Helper Namespace](https://github.com/UberSnip/SocialMusicApp/wiki/Helper-Classes). This namespace of classes greatly reduces the number of lines of code required. Additionally, the Helper Namespace makes it easy to take advantage of the core code without learning the API's. We plan to expand in the future! [View Now](https://github.com/UberSnip/SocialMusicApp/wiki/Helper-Classes).
+
+---
+
 ### Examples
+
+Available snippets, examples, and tutorials.
 
 #### Loading tracks from public-stream [UberSnip API: api.ubersnip.com/tracks.php](https://github.com/UberSnip/SocialMusicApp/wiki/example::Load-Tracks-from-API)
 
