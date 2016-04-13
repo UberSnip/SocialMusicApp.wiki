@@ -1,4 +1,4 @@
-![ss_main](https://github.com/UberSnip/SocialMusicApp/blob/UXBlumIO/UXBlumIO/screen_shots/ss_main.gif?raw=true)
+![ss_main](https://raw.githubusercontent.com/UberSnip/SocialMusicApp/UXBlumIO/UXBlumIO/screen_shots/ss-01.gif)
 ### MainPage 
 `MainPage` is a wrapper for the majority of the content and functionality within this app. Most other pages are embedded within frames, grid-views, scroll-views, or list-views. 
 
@@ -30,3 +30,9 @@ The following are core functions used on this page
 
 	//Load tracks that are favorited/liked
 	void loadUserFavTracks(Platform::String^ user_id);
+
+#### Public Stream / Likes Stream
+
+* The `ToggleButton` at the top right switches between `liked` tracks, and all tracks. 
+* Opening the `Hamburger Menu` (Left-Bar) will allow you to filter between genres
+* Select a track to view it's description page as well as play the track.
