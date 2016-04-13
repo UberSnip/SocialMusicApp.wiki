@@ -1,13 +1,5 @@
 ### Documentation
 
-This social network is a project especially for:
-* Indie Artists' and Indie Record Labels that want to sell music.
-* Developers who wants to build their own music-enabled social network.
-* Learning Windows10 UWP.
-* Learning UI/UX Design for UWP.
-
----
-
 ![ss_main](https://raw.githubusercontent.com/UberSnip/SocialMusicApp/UXBlumIO/UXBlumIO/screen_shots/ss-01.gif)
 
 Classes
@@ -43,3 +35,13 @@ Account Handling - Logging in with the UberSnip API.
 **[UBERSNIP_ACCOUNTS_MANAGER](https://github.com/UberSnip/SocialMusicApp/wiki/class::UBERSNIP_ACCOUNTS_MANAGER)**
 
 Account manager - Support for multi-account networks.
+
+---
+
+### Examples
+
+#### Loading tracks from public-stream [UberSnip API: api.ubersnip.com/tracks.php](https://github.com/UberSnip/SocialMusicApp/wiki/example::Load-Tracks-from-API)
+
+* Connecting to api.ubersnip.com over `WinSock` (UberSnip C++ SDK)
+* Requesting tracks api
+* Adding to a track list.
