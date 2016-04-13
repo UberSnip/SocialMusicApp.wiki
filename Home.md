@@ -2,7 +2,23 @@
 
 ![ss_main](https://raw.githubusercontent.com/UberSnip/SocialMusicApp/UXBlumIO/UXBlumIO/screen_shots/ss-01.gif)
 
-Classes
+#### What's available now?
+
+	• Accounts 
+	• Multi-Account handling
+	• PHP API
+	• API Integration
+	• Token based authentication
+	• Track-lists (Load public of likes stream)
+	• Track display page
+	• Likes
+	• Comments
+	• Categories (Filter by genre)
+	• Media Player (Audio)
+	• KeenIO Analytics
+	• UI/UX Design
+
+### Classes
 
 **[UBERSNIP_TRACK](https://github.com/UberSnip/SocialMusicApp/wiki/class::UBERSNIP_TRACK)**
 
