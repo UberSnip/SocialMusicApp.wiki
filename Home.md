@@ -1,5 +1,9 @@
 ### Documentation
 
+[Like us on Facebook](https://www.facebook.com/UberSnipDev)
+
+[Follow us on Twitter](https://twitter.com/UberSnipDev)
+
 ![ss_main](https://raw.githubusercontent.com/UberSnip/SocialMusicApp/UXBlumIO/UXBlumIO/screen_shots/ss-01.gif)
 
 #### What's available now?
