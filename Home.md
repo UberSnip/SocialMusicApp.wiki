@@ -53,3 +53,8 @@ Available snippets, examples, and tutorials.
 * Connecting to api.ubersnip.com over `WinSock` (UberSnip C++ SDK)
 * Requesting tracks api
 * Adding to a track list.
+
+#### Sending data to KeenIO (Analytics)
+
+* Sending via [`Helper Classes`](https://github.com/UberSnip/SocialMusicApp/wiki/Helper-Classes)
+* Sending with [KeenIO C++ SDK (Managed)](https://github.com/UberSnip/keenio-cpp-sdk/)
