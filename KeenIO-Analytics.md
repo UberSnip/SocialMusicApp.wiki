@@ -33,4 +33,4 @@ Set your `Project ID` and `Master Key` accordingly.
 	// Request Data via URL : Parameters = project_id, collection_name, event_name, event_property
 	UberSnip::HELPER::KeenIO::ReceiveData("https://api.keen.io/3.0/projects/PROJECT_ID?api_key=key");
 
-[https://github.com/UberSnip/keenio-cpp-sdk](View the SDK Documentation here).
+[View the SDK Documentation here](https://github.com/UberSnip/keenio-cpp-sdk).
